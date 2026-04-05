@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline": "#7b7b76",
+                    "surface-container": "#f0eee8",
+                    "on-error": "#fff7f6",
+                    "secondary-fixed-dim": "#ebd0ae",
+                    "surface-container-lowest": "#ffffff",
+                    "background": "#fcf9f5",
+                    "on-primary-fixed": "#4e3c21",
+                    "error-container": "#fd795a",
+                    "tertiary": "#865239",
+                    "on-secondary": "#fff8f2",
+                    "on-tertiary-container": "#63361f",
+                    "on-tertiary-fixed-variant": "#6e3f27",
+                    "tertiary-dim": "#78472e",
+                    "secondary": "#6f5c40",
+                    "surface-container-high": "#eae8e2",
+                    "secondary-dim": "#635035",
+                    "surface-tint": "#705c3e",
+                    "surface-container-low": "#f6f3ee",
+                    "on-secondary-fixed-variant": "#6c583d",
+                    "surface-dim": "#dcdad4",
+                    "tertiary-fixed-dim": "#eead8d",
+                    "on-secondary-fixed": "#4d3c23",
+                    "on-primary": "#fff8f2",
+                    "on-error-container": "#6e1400",
+                    "error-dim": "#791903",
+                    "on-tertiary": "#fff7f5",
+                    "tertiary-fixed": "#feba9a",
+                    "outline-variant": "#b3b2ac",
+                    "surface": "#fcf9f5",
+                    "secondary-fixed": "#f9debb",
+                    "primary-dim": "#645033",
+                    "inverse-surface": "#0e0e0c",
+                    "primary": "#705c3e",
+                    "primary-fixed": "#fbdeb9",
+                    "surface-variant": "#e4e2dc",
+                    "primary-container": "#fbdeb9",
+                    "on-primary-fixed-variant": "#6d583b",
+                    "inverse-primary": "#fee1bb",
+                    "error": "#a73b21",
+                    "primary-fixed-dim": "#ecd0ab",
+                    "secondary-container": "#f9debb",
+                    "on-surface-variant": "#5f5f5a",
+                    "on-primary-container": "#624f32",
+                    "surface-bright": "#fcf9f5",
+                    "on-background": "#32332e",
+                    "on-secondary-container": "#614f34",
+                    "on-tertiary-fixed": "#4b230d",
+                    "on-surface": "#32332e",
+                    "inverse-on-surface": "#9e9d99",
+                    "surface-container-highest": "#e4e2dc",
+                    "tertiary-container": "#feba9a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Manrope', sans-serif; }
+        h1, h2, h3, .font-serif { font-family: 'Noto Serif', serif; }
+        .glass-nav {
+            background: rgba(252, 249, 245, 0.8);
+            backdrop-filter: blur(20px);
+        }
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(252, 249, 245, 0), rgba(252, 249, 245, 1));
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased">
+<!-- TopNavBar -->
+<header class="docked full-width top-0 sticky z-50 bg-stone-50/80 dark:bg-stone-950/80 backdrop-blur-xl">
+<nav class="flex justify-between items-center max-w-7xl mx-auto px-8 h-20">
+<div class="text-2xl font-serif italic text-stone-800 dark:text-stone-200">Ethereal Sanctuary</div>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-stone-500 dark:text-stone-400 font-sans tracking-widest text-xs uppercase hover:text-[#705c3e] transition-colors duration-300" href="index.html">Home</a>
+<a class="text-stone-500 dark:text-stone-400 font-sans tracking-widest text-xs uppercase hover:text-[#705c3e] transition-colors duration-300" href="service.html">Services</a>
+<a class="text-[#705c3e] dark:text-[#fbdeb9] border-b-2 border-[#705c3e] pb-1 font-sans tracking-widest text-xs uppercase" href="about&gallary.html">Gallery</a>
+<a class="text-[#705c3e] dark:text-[#fbdeb9] border-b-2 border-[#705c3e] pb-1 font-sans tracking-widest text-xs uppercase" href="about&gallary.html">About</a>
+</div>
+<button onclick="window.location.href='booking&contact.html'" class="bg-primary text-on-primary px-6 py-2 rounded text-sm font-medium hover:bg-primary-dim transition-all duration-300 scale-95 duration-200 ease-in-out">
+                Book Now
+            </button>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative h-[819px] flex items-end overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Serene spa interior" class="w-full h-full object-cover" data-alt="Luxurious minimalist spa interior with soft natural lighting, warm stone textures, and a reflecting pool with floating petals" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRRwZCguj_7It6Evg8XdOeAOZWaRpOPdgTMvVSNIt4KrSgYfkshCQWgQb3TFlPonjAGw9z-sM-sZS1BW37vRcoVOGjgjtOqDIc7JWh91ST3hqODjJTsCokg2dXrb-8YWY6No4w_CT7PQRpsZpMMDgK6JrR_bgZdK6PIoq5s1PIf_Vkfx8ExwpmXkbCYD6H5JBVKnc3oux_qdxGxLcYv3cvdniaoNseBeFSRBfTmrCmEO5wfdGpnfwsBz_pfqoVN7EW2itBV09Y29g"/>
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-8 pb-20 w-full">
+<span class="text-primary font-label tracking-[0.3em] uppercase text-xs mb-4 block">Welcome to Your Peace</span>
+<h1 class="text-6xl md:text-8xl font-serif text-on-surface leading-tight max-w-4xl">
+                    Our Journey to <br/><span class="italic text-primary">Stillness &amp; Style</span>
+</h1>
+</div>
+</section>
+<!-- Our Story (The Poetic Description) -->
+<section class="py-32 px-8 max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-16 items-center">
+<div class="md:col-span-5 relative">
+<img alt="Holistic beauty" class="rounded-xl w-full aspect-[4/5] object-cover shadow-2xl" data-alt="Close up of essential oils being mixed in a ceramic bowl with delicate white flowers on a textured linen cloth" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBXrz_wj3NToprGLau8zA28Pipr6kkWEQGUzO-jLO7q1-CdiksdBqLF-2mGGBGNGCLbeSzXKBRchcMsgHC54X5j7R9gOTT2eWS0iP9y6M-qNb4j5DqjZ-z-Q9GsNyjfoJoY-8carHnQgL_avBkkmRjJY6a419popnIciqT8xPqhnuttMDyQcltu7PeeDmb0JoOyne7IWsh4wgKgENJvE8OpUEQt51hcawjV9coPFPQoDYq0xT1eV2j3wXndoMQntf6o99PrQlnpQE"/>
+<div class="absolute -bottom-8 -right-8 w-48 h-48 bg-primary-container rounded-xl -z-10"></div>
+</div>
+<div class="md:col-span-7 md:pl-12">
+<h2 class="text-4xl font-serif text-on-surface mb-8">A Sanctuary for Your Soul</h2>
+<div class="space-y-6 text-on-surface-variant text-lg leading-relaxed font-body font-light">
+<p>Founded on the belief that beauty is an outward expression of inner harmony, Ethereal Sanctuary was born from a singular vision: to create a space where the frantic pace of the modern world dissolves into a whisper.</p>
+<p>Our philosophy is rooted in holistic elegance. We treat the hair, the skin, and the spirit as an interconnected whole. Every stroke of a brush, every drop of botanical oil, and every moment of silence is curated to restore your natural radiance.</p>
+<p>This is not just a salon; it is a ritual. We invite you to shed the weight of the day and rediscover the stillness that lives within you.</p>
+</div>
+<div class="mt-12 flex items-center gap-4">
+<div class="h-[1px] w-12 bg-primary"></div>
+<span class="italic font-serif text-primary">Mastering the Art of Presence</span>
+</div>
+</div>
+</div>
+</section>
+<!-- The Gallery (High-Fashion Bento Grid) -->
+<section class="bg-surface-container-low py-32 px-8">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div>
+<span class="text-primary font-label tracking-[0.2em] uppercase text-xs mb-2 block">The Collection</span>
+<h2 class="text-5xl font-serif">Curated Moments</h2>
+</div>
+<p class="max-w-md text-on-surface-variant font-light italic">A visual anthology of transformation, interior serenity, and the delicate details that define our craft.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 md:grid-rows-2 gap-6 h-auto md:h-[900px]">
+<div class="md:col-span-2 md:row-span-2 overflow-hidden rounded-xl">
+<img alt="Interior View" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="Architectural shot of a luxury spa treatment room with arched doorways and soft ambient golden lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3ddNMFgcY28oIsl_4kXmq5bErvUMyDhVhqiVp-ci6tc0zMtFcjZ5dKwSGbKCxNjexA4qAcdRVsD8wXgeNsuk9MQ88YWOlzh2r-Ln_DGm1ri7ttkDF5KUPhWMdv5zUFhyaXAMA28-SI6bEAJPh1g3bPMD7p1GBZNkGK8vXH9uP6AutsYfOKRI6GaYpCCWoboxxBZkXjoYGrY3Cual9zIYo_q9njwXnSlg-0w3fJK8409a1I9HPzYVYmEUq9nSWRDub-txUMwAk06o"/>
+</div>
+<div class="md:col-span-1 md:row-span-1 overflow-hidden rounded-xl">
+<img alt="Treatment" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="Overhead view of a person receiving a massage with hot stones in a dimly lit serene environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqXD9w4aKn3rHWoYomj2ZNO5FpjsqJc8YIp7BhPICX5mm10C-FJKXX2dbaCV1rchYiP7CsWM7sVGO2imqvSmL_hZPxyFPL0Rw63s1Joj7EG64RNwlHVJ9zLDoZC0CAu9LxOeN6VVrUZFczuRzHYqngOpWlTuHDInnsMDpYKOjQuzANSBOQtxVIpT7Y0TUG-BGWOiKiTZp5yeOB8w9f9eMpr1hvm1uxULwzXbhKEc5i5q3lqKyHDMDKO4laCiEctw-xupHHAIqiqfE"/>
+</div>
+<div class="md:col-span-1 md:row-span-2 overflow-hidden rounded-xl">
+<img alt="Stylist Result" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="Editorial style portrait of a woman with perfectly styled flowing blonde hair in soft natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBr5h809HNb4pQjdFQfoEqTSeMb1XF1r6TsfgVoAHGjwuFLLGv8wVi05zlpUawPbZboVs3UJDhww21_ZcdtW3kSiH4U-OQRuRQCFP-HxoYiOMfYGeIl9eCebQDsuQFYqy13cD7eBh1X2Wci9bPaShFsXUi3Y3GX69wiT3UEmwlwAEN0ex_9Y9kI1ua_XPWtrXHrRd9bPh9GfkMSxfh2gYjcMDjWL4-Y4kxLK_6J7YAF1qbvqHJompeAEt4f29uq4EviibJVTZkBW1M"/>
+</div>
+<div class="md:col-span-1 md:row-span-1 overflow-hidden rounded-xl">
+<img alt="Products" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="Close-up of high-end glass skincare bottles arranged on a marble shelf with soft leaf shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuNFYYCjT6_aROoZ3VyC3mFEYhIk5wiLfsKm81SR997H1s2HY8CHTanbamhjO46OIY7ec6XunL0MAVjJZ03MBm1BK2ubeepgsmCZc0igT9Zt6SGRuDh0SH7dqMn-lgwDSIhoPDJsNWoLZarbtkqc0LkFZAn-_rhR3nydoPKmxr2Q0GzPP2L-uMYyrQV6ar4HpFAzgh2HoKqvvFyC7ZLma0D0rLmXEhN8cnY3WRDCRVTMCLhCmXRrpoX1Jo9ozRQNvaT5Mllz-jgQQ"/>
+</div>
+</div>
+</div>
+</section>
+<!-- The Team (Minimal Elegant Section) -->
+<section class="py-32 px-8 max-w-7xl mx-auto">
+<div class="text-center mb-24">
+<h2 class="text-4xl font-serif mb-4">The Hands Behind the Harmony</h2>
+<p class="text-on-surface-variant font-light tracking-wide uppercase text-xs">Our Master Practitioners</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-16">
+<!-- Team Member 1 -->
+<div class="group text-center">
+<div class="relative mb-8 overflow-hidden rounded-lg aspect-[3/4]">
+<img alt="Master Stylist" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" data-alt="Professional portrait of a sophisticated female stylist in a minimalist cream outfit with soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIkY03pj7O5xXh1yXkPZa1ysj5LVWOxmmPhc_HJgVr2y03zN8o_hydPxjf4baEzs_kLcEXp7eKo4ysokaNpKd_v4JSivC-m8-LTtAWMjOLMZjqiddbxCfmamwanmUXZdyiGGjzmRRwvxzk1-oyBpG5LGtlHiZBKnmAVxP0T-ykfg2QYWp9SQm68LsAacdeI71PQwwXdBnD1psBWiJ9aWvgBudiwGIL3uUWs28eG2w9m5yD8DGM-RuEl2_VmRH_sBzn4Mh_HxEjRUo"/>
+</div>
+<h3 class="text-2xl font-serif mb-1">Elena Vance</h3>
+<p class="text-primary font-label text-xs uppercase tracking-widest mb-4">Master Hair Artisan</p>
+<p class="text-on-surface-variant font-light leading-relaxed px-4">With 15 years of experience in Parisian salons, Elena treats hair as a canvas for sculptural light.</p>
+</div>
+<!-- Team Member 2 -->
+<div class="group text-center">
+<div class="relative mb-8 overflow-hidden rounded-lg aspect-[3/4]">
+<img alt="Wellness Director" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" data-alt="Calm portrait of a woman with natural beauty, wearing linen, looking serene against a warm beige background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuApsI4nYxHbhH8YtHmIhxY3RUyy9k-iF7HXCJziO01eO8OWEowa2Gm41l1vjqYIR0BaNYCAmBnssEsPY2vs73gcVWk-IX3budE666MrdIfFW3KsCDoC304962b0GRzakZBmK2DGlyJ1T7TZPHtlrGR1A3ktD-GbloOlQFoMxVNrmXc_yqe8KHgl10vcDW16d4Rc0cmQpRrjqawLpfv7bZXRRYa_c1qXZ2plVHF05TXxYAIq3upbAfD08EXhubBppP8jtOPqb21zSDE"/>
+</div>
+<h3 class="text-2xl font-serif mb-1">Julian Thorne</h3>
+<p class="text-primary font-label text-xs uppercase tracking-widest mb-4">Lead Holistic Therapist</p>
+<p class="text-on-surface-variant font-light leading-relaxed px-4">Julian specializes in ancient touch techniques merged with modern neurological science for deep recovery.</p>
+</div>
+<!-- Team Member 3 -->
+<div class="group text-center">
+<div class="relative mb-8 overflow-hidden rounded-lg aspect-[3/4]">
+<img alt="Skincare Expert" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" data-alt="Close up portrait of a man with clean, glowing skin and a calm expression in soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCK8ouDvdLd41NLmSlMoFLf3SQeWsRonA85gA8tfQGGhZ6cbm3bOFjkWgcdPUDDJaoWjlV3mlcFfhlAW9aZnQghqQNtjSAmRNFjrAQ0PztfU25bypIm5ByJdZUT6UgeGXjWwUuMaNumTTPhKh3i8LUEdljLM0R63EqQ6arZC79t9s9E6d01DUecDViD5u3J3dgpQaJuS6oFZN9tPD1NkRtC5rNy7Pd8V9fe69VjVnrC-o31bEcIdXvcTokH4BjDxALR0QBmJqA5zoU"/>
+</div>
+<h3 class="text-2xl font-serif mb-1">Marcus Aurel</h3>
+<p class="text-primary font-label text-xs uppercase tracking-widest mb-4">Dermal Specialist</p>
+<p class="text-on-surface-variant font-light leading-relaxed px-4">Marcus approaches skin health through the lens of longevity and organic chemical balance.</p>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-24 bg-surface-container-high relative overflow-hidden">
+<div class="max-w-4xl mx-auto px-8 text-center relative z-10">
+<h2 class="text-4xl font-serif mb-8 text-on-surface leading-snug">Are you ready to experience the ethereal?</h2>
+<p class="text-lg text-on-surface-variant mb-12 font-light italic">Reservations are highly encouraged. We look forward to your arrival.</p>
+<div class="flex flex-col md:flex-row justify-center gap-6">
+<button onclick="window.location.href='booking&contact.html'" class="bg-primary text-on-primary px-10 py-4 rounded font-medium text-sm uppercase tracking-widest hover:bg-primary-dim transition-all duration-300">
+                        Secure a Session
+                    </button>
+<button onclick="window.location.href='service.html'" class="text-primary font-serif italic text-lg px-10 py-4 border-b border-primary/20 hover:border-primary transition-all duration-300">
+                        View our Treatment Menu
+                    </button>
+</div>
+</div>
+<!-- Decorative Element -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/5 rounded-full blur-[100px]"></div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-stone-100 dark:bg-stone-900 full-width py-16">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-7xl mx-auto px-8">
+<div class="space-y-6">
+<div class="text-xl font-serif text-stone-800 dark:text-stone-200">Ethereal Sanctuary</div>
+<p class="font-sans text-stone-600 dark:text-stone-400 leading-relaxed text-sm">
+                    A curated space for the intersection of wellness and high-fashion hair artistry. Quiet luxury for the discerning soul.
+                </p>
+</div>
+<div class="flex flex-col gap-4">
+<span class="text-stone-900 dark:text-stone-100 font-semibold mb-2">Connect</span>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#705c3e] transition-colors text-sm opacity-80 hover:opacity-100" href="#">Instagram</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#705c3e] transition-colors text-sm opacity-80 hover:opacity-100" href="#">Pinterest</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#705c3e] transition-colors text-sm opacity-80 hover:opacity-100" href="#">Facebook</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="text-stone-900 dark:text-stone-100 font-semibold mb-2">Navigation</span>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#705c3e] transition-colors text-sm opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#705c3e] transition-colors text-sm opacity-80 hover:opacity-100" href="#">Terms of Service</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#705c3e] transition-colors text-sm opacity-80 hover:opacity-100" href="#">Careers</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="text-stone-900 dark:text-stone-100 font-semibold mb-2">Hours</span>
+<p class="text-stone-500 dark:text-stone-400 text-sm">Tue – Sat: 10am – 7pm</p>
+<p class="text-stone-500 dark:text-stone-400 text-sm">Sun – Mon: By Appointment</p>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 mt-16 pt-8 border-t border-stone-200 dark:border-stone-800">
+<p class="font-sans text-stone-500 dark:text-stone-400 text-xs text-center">
+                © 2024 Ethereal Sanctuary. All rights reserved.
+            </p>
+</div>
+</footer>
+</body></html>
